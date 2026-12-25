@@ -1,4 +1,4 @@
-### Hi, I'm Bella (Huiying Du) 👋
+### Hi, I'm Bella 👋
 
 I build small machines that sense and react: sensors, vision-guided robots, and the data pipelines behind them. Applying to study engineering.
 
