@@ -9,6 +9,7 @@ I build small, cute machines that sense and react: sensors, vision-guided robots
 | 🐱 | **[Laser Lego Meow](https://github.com/FELIS11011/lasercat)** | vision-guided laser cat toy: YOLOv8 + Kalman filter + ESP32-S3 turret that moves like prey · [demo](https://felis11011.github.io/lasercat/) |
 | 🧊 | **[Fridge Cat](https://github.com/FELIS11011/fridge-cat)** | low-power ESP32-C3 cat that hugs the fridge handle, watches the door with an IMU, droops a sunflower |
 | ⚽ | **[Muse Soccer Gadget](https://github.com/FELIS11011/muse-soccer-gadget)** | talking soccer keychain: code-generated 3D-printed cases + Chinese UI firmware patches for an ESP32-S3 AMOLED |
+| 🧸 | **[Plush Coaster Stand](https://github.com/FELIS11011/plush-coaster-stand)** | 3D-printed roller coaster that holds 10 plush keychains, with a cart on skate bearings: snap-fit, no glue, CAD in Python |
 
 #### 🎮 Games + tools
 | | Project | What it is |
